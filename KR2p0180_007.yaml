@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0180/chant/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 七凡悅人勿吝也身必從之言及則明舉之而毋𢠿凡交毋央必使有末凡於徵毋畏毋獨言獨處則習父兄之所樂苟無大害少枉入之可也已則勿復言也凡憂患之事欲任樂事欲後身欲靜而毋憾慮欲淵而毋𢠿行欲勇而必至貌欲壯而毋拔心欲柔齊而泊喜欲智而亡末樂欲懌而又有志憂欲斂而毋昏怒欲浧而毋希進欲遜而毋巧退欲尋而毋輕欲皆度而毋𢠿
+  hash: sha256:689dc1a1044d73a80567082358cbac1da5a906920c088bc7b9f397170d099a08
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0180_CHANT_007-1a.1-h}
+metadata:
+  title: 性自命出
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0180.xml
+hash: sha256:d8d7cb8d88b581654c50583d89d956b6ecc7bba9deb1074cdc76ec853de7be93

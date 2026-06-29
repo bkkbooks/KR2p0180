@@ -1,0 +1,120 @@
+canonical_identifier: bkk:krp/KR2p0180/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2p0180/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 性自命出
+  identifiers:
+    krp: KR2p0180
+  tags:
+    tls-internal:
+    - swl
+    - tr-en
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0180.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0180_001-CHANT.yaml, hash: 'sha256:85018d341bc222a3c1a4e44c685d6bbf8f8b47d3787ee48ee7d6969753227234'}
+  - {seq: 2, filename: KR2p0180_002-CHANT.yaml, hash: 'sha256:51acfb7c650a7a7859eb029dc713e7a219d71cb71b205e1dc839b8b5833a4dce'}
+  - {seq: 3, filename: KR2p0180_003-CHANT.yaml, hash: 'sha256:f70264378926ad0e797d9b3abe5905e5124c4cacf8887d66137fa4870905715e'}
+  - {seq: 4, filename: KR2p0180_004-CHANT.yaml, hash: 'sha256:d99acb1fc8a4d9e92c8cfee5cee25c149acbd1570a63c75a879319acd4b77b65'}
+  - {seq: 5, filename: KR2p0180_005-CHANT.yaml, hash: 'sha256:ba5af5a3b8fe13831a850e9fe8fd5621a71b0d1a8fdb54534832fcdcdab3c5b5'}
+  - {seq: 6, filename: KR2p0180_006-CHANT.yaml, hash: 'sha256:3d242658ba66431bc7939568cff2c607deeb5bf023888b360ce209fb801801a1'}
+  - {seq: 7, filename: KR2p0180_007-CHANT.yaml, hash: 'sha256:d8d7cb8d88b581654c50583d89d956b6ecc7bba9deb1074cdc76ec853de7be93'}
+  - {seq: 8, filename: KR2p0180_008-CHANT.yaml, hash: 'sha256:e90a1004ef6ac1bec69cbc36ced5783e100e01c74e13a7f07a213dbea0221d69'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0180_001-CHANT.markers.yaml, hash: 'sha256:e8720272f886e075b2512f6c6f966136c34060340fc375f60582ca2096344453'}
+  - {seq: 2, role: markers, filename: assets/KR2p0180_002-CHANT.markers.yaml, hash: 'sha256:a33424e7cfaf287adbfae48e3e0acca083efe3fd24da5b5a4f0b332fb3b2b448'}
+  - {seq: 3, role: markers, filename: assets/KR2p0180_003-CHANT.markers.yaml, hash: 'sha256:04858647c921a181f7293eba9958de9c2c57d696df6ea0692eacd914b27f0a77'}
+  - {seq: 4, role: markers, filename: assets/KR2p0180_004-CHANT.markers.yaml, hash: 'sha256:e0e27397e7141daf23be5daa409937e201d00692ff79cb4fa3a959421b6a9dc3'}
+  - {seq: 5, role: markers, filename: assets/KR2p0180_005-CHANT.markers.yaml, hash: 'sha256:ff54e8c418d8754f60eea6df58548ac4d9a2be9dec5210f09d7b0c4ad34e01a0'}
+  - {seq: 6, role: markers, filename: assets/KR2p0180_006-CHANT.markers.yaml, hash: 'sha256:772b43ec478313de4bbd86e9a8ba556bb4761d894e6b15501214805e12554318'}
+  - {seq: 7, role: markers, filename: assets/KR2p0180_007-CHANT.markers.yaml, hash: 'sha256:c904ae5414641e8cc237a35e83484708553bcbebbeb0e39b2f982f8b79098d71'}
+  - {seq: 8, role: markers, filename: assets/KR2p0180_008-CHANT.markers.yaml, hash: 'sha256:cdd12ed1a8892f990b9a042a2d7ac57a2c4c43ac86a96a42260c84ba0e2592c3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0180_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 342
+  label: 一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2p0180_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 75
+  label: 二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2p0180_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 101
+  label: 三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2p0180_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 288
+  label: 四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2p0180_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 396
+  label: 五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR2p0180_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 187
+  label: 六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR2p0180_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 145
+  label: 七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR2p0180_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 59
+  label: 八
+  type: section
+  level: 1
+hash: sha256:56edbe448a9c0b49be24625771b8bcf7005e390aa1e0ded5f526cad2072130f7

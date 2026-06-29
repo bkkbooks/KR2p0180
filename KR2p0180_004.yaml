@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0180/chant/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四凡聲其出於情也信然後其入撥人之心也厚聞笑聲則鮮如也斯喜聞歌謠則陶如也斯奮聽琴瑟之聲則悸如也斯戁觀㒀武則齊如也斯作觀韶夏則勉如也斯儉詠思而動心喟如也其居節也舊其反善復始也慎其入也順主其德也鄭衛之樂則非其聲而縱之也凡古樂和心益樂和指皆教其人者也賚武樂取韶夏樂情凡至樂必悲哭亦悲皆至其情也哀樂其性相近也是故其心不遠哭之動心也浸殺其剌戀戀如也戚然以終樂之動心也濬深鬱滔其刺則流如也以悲悠然以思凡憂思而後悲凡樂思而後欣凡思之用心為甚戁思之方也其聲變則其心變其心變則其聲亦然吟由哀也噪由樂也啾由聲也嘔由心也喜斯慆慆斯奮奮斯迹迹斯猷猷斯舞舞喜之終也慍斯憂憂斯戚戚斯難難斯戁戁斯踊踊慍之終也
+  hash: sha256:6f7db5f42898209087424f686bdc01a0ea60e189bbdf33530739108f74b6fae6
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0180_CHANT_004-1a.1-h}
+metadata:
+  title: 性自命出
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0180.xml
+hash: sha256:b05e26cc7f37f4e020a63663de799f4b2bc37ebbe9813aa31e7ad79d6de34e5a

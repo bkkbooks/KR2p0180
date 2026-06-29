@@ -1,0 +1,119 @@
+canonical_identifier: bkk:krp/KR2p0180/v1
+canonical_location: https://kanripo.org/bkk/KR2p0180/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 性自命出
+  identifiers:
+    krp: KR2p0180
+  tags:
+    tls-internal:
+    - swl
+    - tr-en
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0180.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0180_001.yaml, hash: 'sha256:85018d341bc222a3c1a4e44c685d6bbf8f8b47d3787ee48ee7d6969753227234'}
+  - {seq: 2, filename: KR2p0180_002.yaml, hash: 'sha256:51acfb7c650a7a7859eb029dc713e7a219d71cb71b205e1dc839b8b5833a4dce'}
+  - {seq: 3, filename: KR2p0180_003.yaml, hash: 'sha256:f70264378926ad0e797d9b3abe5905e5124c4cacf8887d66137fa4870905715e'}
+  - {seq: 4, filename: KR2p0180_004.yaml, hash: 'sha256:b05e26cc7f37f4e020a63663de799f4b2bc37ebbe9813aa31e7ad79d6de34e5a'}
+  - {seq: 5, filename: KR2p0180_005.yaml, hash: 'sha256:14915ce6bf8aa8213f794af42460b798d4946743094b908c29fad255fbc70a51'}
+  - {seq: 6, filename: KR2p0180_006.yaml, hash: 'sha256:78ae560fc8d58f5921aa494a7129bf4cfeeb2c9c66e382f74a93255bdf383913'}
+  - {seq: 7, filename: KR2p0180_007.yaml, hash: 'sha256:d8d7cb8d88b581654c50583d89d956b6ecc7bba9deb1074cdc76ec853de7be93'}
+  - {seq: 8, filename: KR2p0180_008.yaml, hash: 'sha256:e90a1004ef6ac1bec69cbc36ced5783e100e01c74e13a7f07a213dbea0221d69'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0180_001.markers.yaml, hash: 'sha256:94916e29ddbbba9cb3f90d3394b1b491833c368b9e76e0ff821b22d3545a0071'}
+  - {seq: 4, role: markers, filename: assets/KR2p0180_004.markers.yaml, hash: 'sha256:0adc9880de1b55c7540d3ad4a7fdd720171e81dc333458e54a8918c8214f810a'}
+  - {seq: 5, role: markers, filename: assets/KR2p0180_005.markers.yaml, hash: 'sha256:0fa152efac3040afdea0b1f900700ce60aa46e96efda5d512a80300d48e8dde2'}
+  - {seq: 6, role: markers, filename: assets/KR2p0180_006.markers.yaml, hash: 'sha256:a4fb87bc641577b349ad36866a8d70fa799bd92ff6ed67826b0921e7db83f2bc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0180_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 342
+  label: 一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2p0180_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 75
+  label: 二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2p0180_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 101
+  label: 三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2p0180_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 288
+  label: 四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2p0180_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 396
+  label: 五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR2p0180_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 187
+  label: 六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR2p0180_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 145
+  label: 七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR2p0180_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 59
+  label: 八
+  type: section
+  level: 1
+hash: sha256:a2aa340756cf4a9ee2e1d80ee9978ee4a909d67d2f0378004bda4e755f264b6b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
